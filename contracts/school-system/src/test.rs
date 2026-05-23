@@ -86,7 +86,6 @@ fn test_get_student_returns_correct_data() {
     let student = ctx.client.get_student(&1u64);
     assert_eq!(student.id, 1);
     assert_eq!(student.name, name);
-    assert!(student.active);
     assert_eq!(student.total_paid, 0);
 }
 

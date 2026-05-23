@@ -18,7 +18,6 @@ pub struct Student {
     pub wallet: Address,
     pub grade: Grade,
     pub total_paid: i128,
-    pub active: bool,
 }
 
 /// A single tuition payment entry
