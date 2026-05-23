@@ -1,0 +1,4 @@
+target/
+.env
+wasm_hash.txt
+contract_id.txt
