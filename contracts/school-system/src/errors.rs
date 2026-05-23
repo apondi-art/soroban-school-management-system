@@ -3,11 +3,11 @@ use soroban_sdk::contracterror;
 #[contracterror]
 #[derive(Copy, Clone, Debug, Eq, PartialEq, PartialOrd, Ord)]
 #[repr(u32)]
-pub enum Error {
+pub enum SchoolError {
     /// Payment amount must be greater than zero
-    BadAmount = 1,
-    /// No learner found with the given ID
-    NotFound = 2,
+    InvalidPayment = 1,
+    /// No student found with the given ID
+    StudentMissing = 2,
     /// Caller is not authorized to perform this action
-    Forbidden = 3,
+    AccessDenied = 3,
 }

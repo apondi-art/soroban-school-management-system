@@ -1,6 +1,6 @@
 -include .env
 
-WASM := ../../target/wasm32-unknown-unknown/release/academy.wasm
+WASM := ../../target/wasm32v1-none/release/school_system.wasm
 
 .PHONY: build test fmt clean upload deploy
 

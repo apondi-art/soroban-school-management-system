@@ -8,4 +8,4 @@ mod types;
 #[cfg(test)]
 mod test;
 
-pub use contract::Academy;
+pub use contract::SchoolSystem;
